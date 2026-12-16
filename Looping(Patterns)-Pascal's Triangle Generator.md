@@ -27,9 +27,18 @@ To write a Python program that generates **Pascal's Triangle** using numbers. Th
 ---
 
 ## 🧪 Program
-Add Code Here
+~~~
+a = int(input("Enter the first number: "))
+b = int(input("Enter the second number: "))
+f = lambda a, b: a + b
+result = f(a, b)
+print("Sum =", result)
 
+~~~
 ## Sample Output
+<img width="1015" height="135" alt="image" src="https://github.com/user-attachments/assets/a844cbe9-9e55-40a3-b2c8-f0432b17c29d" />
 
 ## Result
 
+
+ Python program that generates **Pascal's Triangle** using numbers. The number of rows is accepted from the user.
