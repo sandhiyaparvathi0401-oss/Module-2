@@ -28,17 +28,31 @@ To write a Python program that generates **Pascal's Triangle** using numbers. Th
 
 ## 🧪 Program
 ~~~
-a = int(input("Enter the first number: "))
-b = int(input("Enter the second number: "))
-f = lambda a, b: a + b
-result = f(a, b)
-print("Sum =", result)
+n = int(input("Enter the number of rows: "))
+for i in range(n):
+    for j in range(n - i - 1):
+        print(" ", end=" ")
+
+    for k in range(i + 1):
+        num = 1
+        for x in range(k):
+            num = num * (i - x) // (x + 1)
+
+        print(num, end="   ")
+
+    print()
+
+
 
 ~~~
 ## Sample Output
-<img width="1015" height="135" alt="image" src="https://github.com/user-attachments/assets/a844cbe9-9e55-40a3-b2c8-f0432b17c29d" />
+<img width="1026" height="457" alt="Screenshot 2026-12-16 222127" src="https://github.com/user-attachments/assets/eb98c701-7438-4eb9-94cd-6f99410355a0" />
 
 ## Result
+
+
+
+Python program that generates **Pascal's Triangle** using numbers. The number of rows is accepted from the user.
 
 
  Python program that generates **Pascal's Triangle** using numbers. The number of rows is accepted from the user.
