@@ -10,24 +10,16 @@ To write a Python program that defines a **lambda function** which takes two arg
 
 ## 🧾 Program
 ~~~
-n = int(input("Enter the number of rows: "))
-for i in range(n):
-    for j in range(n - i - 1):
-        print(" ", end=" ")
+a = int(input())
+b = int(input())
 
-    for k in range(i + 1):
-        num = 1
-        for x in range(k):
-            num = num * (i - x) // (x + 1)
+f = lambda a, b: a + b
 
-        print(num, end="   ")
-
-    print()
-
+print(f(a, b))
 
 ~~~
 ## Output
-<img width="1026" height="457" alt="image" src="https://github.com/user-attachments/assets/00ab57c6-b16d-4aa8-a47e-47a523fd7287" />
+<img width="1025" height="152" alt="image" src="https://github.com/user-attachments/assets/de1a69c2-5817-49fb-ad08-fa1db724f0aa" />
 
 ## Result
 
